@@ -32,11 +32,11 @@
 
 stdenv.mkDerivation rec {
   pname = "coucou";
-  version = "0.8.2";
+  version = "0.8.3";
 
   src = fetchurl {
     url = "https://github.com/Louis-CFM/coucou/releases/download/linux-v${version}/Coucou-Linux-${version}-amd64.deb";
-    hash = "sha256-zVq7elK0LQMK37A0DX5Ldfmmf4FnsuCmaRi+aHP2O0U=";
+    hash = "sha256-DsdVBTlM4+Nwg1g3sm9UJRPLvzIMteItLFfqXfPUFj4=";
   };
 
   nativeBuildInputs = [
